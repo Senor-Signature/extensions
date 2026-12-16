@@ -30,7 +30,7 @@ Features include:
 
 ### Download
 
-https://github.com/kaylavie/senorsignature-extensions/releases
+https://github.com/Senor-Signature/extensions/releases
 
 ### Documentation
 
@@ -63,7 +63,7 @@ https://senorsignature.com/
 
 ## Issues and Feedback
 
-https://github.com/kaylavie/senorsignature-extensions/issues
+https://github.com/Senor-Signature/extensions/issues
 
 ## Licensing
 

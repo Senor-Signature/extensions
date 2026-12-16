@@ -83,7 +83,7 @@ Verify the dependencies:
 
 Download the latest .oxt package from:
 
-https://github.com/kaylavie/senorsignature-extensions/releases
+https://github.com/Senor-Signature/extensions/releases
 
 ### Graphical Installation
 
@@ -224,7 +224,7 @@ or remove its associated image files.
 Clone the repository:
 
 ```bash
-git clone https://github.com/kaylavie/senorsignature-extensions.git
+git clone https://github.com/Senor-Signature/extensions.git
 cd senorsignature
 ```
 
@@ -306,7 +306,7 @@ tamper-evident document signing.
 ## Project Links
 
 - Website: https://senorsignature.com/
-- Source: https://github.com/kaylavie/senorsignature-extensions
-- Releases: https://github.com/kaylavie/senorsignature-extensions/releases
-- Issues: https://github.com/kaylavie/senorsignature-extensions/issues
+- Source: https://github.com/Senor-Signature/extensions
+- Releases: https://github.com/Senor-Signature/extensions/releases
+- Issues: https://github.com/Senor-Signature/extensions/issues
 
